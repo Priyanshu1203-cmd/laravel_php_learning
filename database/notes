@@ -1,0 +1,31 @@
+<!-- <div>
+    <h1>Users list</h1>
+
+    <table >
+        <tr>
+            <td>Name</td>
+            <td>Email</td>
+            <td>Phone</td>
+        </tr>
+        @foreach($users as $user)
+    <tr>
+        <td>{{$user->name}}</td>
+        <td>{{$user->email}}</td>
+        <td>{{$user->phone}}</td>
+    </tr>
+        @endforeach
+    </table>
+</div> -->
+
+
+<!-- <style>
+    table{
+        border:1px solid black;
+    }
+
+
+    td{
+    border: 1px solid black;
+    }
+</style> -->
+
